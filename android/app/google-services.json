@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "959270176573",
+    "project_id": "fithubss-78a6b",
+    "storage_bucket": "fithubss-78a6b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:959270176573:android:64a446b922a3c8a666a754",
+        "android_client_info": {
+          "package_name": "com.example.fithubss"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdrA4soU9nmhsUot4gK-ZbpK-q2ybW_AA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
